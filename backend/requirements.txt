@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+psycopg2-binary
+SQLAlchemy
+alembic
+pydantic
+python-telegram-bot==13.17
+joblib
+scikit-learn
+xgboost
+lightgbm
+pandas
+numpy
+requests
+# Optional: MetaTrader5 if available in environment
+# MetaTrader5
